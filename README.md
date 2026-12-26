@@ -26,7 +26,7 @@ For each token, a month counts once if an active record lists either of two leve
 
 Once a token qualifies, the engine returns **all its active records in the window**, including other procedures and activity before the first match. Active records have no deletion flag in the source file.
 
-To test [configuration test](experiments/v2/working/de7e12a789/controls.csv) whether an existing customer’s configuration could be changed without introducing discrepancies, the September 2023 delivery originally generated under Contract A was reconfigured to use Contract B’s eligibility criteria. The reporting period and underlying source files remained unchanged.
+To [test](experiments/v2/working/de7e12a789/controls.csv) whether an existing customer’s configuration could be changed without introducing discrepancies, the September 2023 delivery originally generated under Contract A was reconfigured to use Contract B’s eligibility criteria. The reporting period and underlying source files remained unchanged.
 
 A September delivery had already been generated under Contract B as part of the regular monthly processing cycle. This provided a benchmark against which to verify the reconfigured delivery. Both extracts should contain identical records, regardless of their previous configurations.
 
