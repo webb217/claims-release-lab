@@ -1,0 +1,15 @@
+{
+  "freeze_commit": "3aaa90334c5200ca632374a52c6b29da32aca270",
+  "designation": "original",
+  "scored_utc": "2026-12-25T19:32:56.756551+00:00",
+  "R": 1.4860115402098313,
+  "total_ratio": 1.1143233396389922,
+  "within_forecast": true,
+  "retrieval_pass": false,
+  "total_pass": false,
+  "exact_parity": true,
+  "reliability_pass": true,
+  "manual_state_repairs": 0,
+  "fallbacks": 0,
+  "all_adoption_criteria_met": false
+}

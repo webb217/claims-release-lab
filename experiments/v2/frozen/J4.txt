@@ -1,0 +1,17 @@
+[Public excerpt. The original protocol refers to the complete private statement. Only the individual examples below have been withheld.]
+
+Decision J4: FREEZE_AND_TEST_V2.
+
+Pilot evidence I checked: Working pilot run de7e12a789. [Individual examples withheld for publication.] I checked both cases against the physical change ledger and the facility/month counts.
+
+My prediction for reserved-test R is 1.30 to 1.65. R is the median across the six contract and transition combinations of median incremental retrieval time divided by median full-rebuild retrieval time.
+
+My reason: The working pilot measured R at 1.507. The six workload ratios ranged from 1.318 to 1.560. I expect comparable source volumes and qualification changes under the same timing protocol. I rounded the observed low end down to 1.30. For the upper end, adding 40 milliseconds to each incremental median while holding full-rebuild times fixed would raise R to 1.650.
+
+My criterion for adopting incremental as default: All correctness and reliability checks must pass, retrieval R must be at most 0.80, and the median total-release ratio must be at most 0.90 across the same six workloads. Total release time includes explanation, verification and publication. Every reserved transition must complete without manual state repair. Repeating a completed release must be safe, and an interrupted update must preserve the last verified delivery. If any criterion fails, retain full rebuild as the default.
+
+Correctness requirement: Zero record-multiset and distinct-token differences against the independent reference for every release. Each physical row occurrence must retain its source provenance. The change ledger and facility/month row and token counts must reconcile exactly.
+
+Record my exact forecast and criteria. Freeze the code, configs, source split, reference, static baseline, timer protocol, and prediction before test access. Use only January–March 2024 for the V2 reserved evaluation. Keep April–June 2024 reserved for V3.
+
+Execute tasks/05_v2_test.md and stop at J5.

@@ -1,0 +1,109 @@
+{
+  "release_checks": {
+    "202306-A": {
+      "release": "c72db3888084",
+      "cases": 354,
+      "exact_ledger_rows": 2244,
+      "facility_month_groups": 84
+    },
+    "202306-B": {
+      "release": "57715dab7d3e",
+      "cases": 300,
+      "exact_ledger_rows": 1991,
+      "facility_month_groups": 84
+    },
+    "202307-A": {
+      "release": "07fbd8a96541",
+      "cases": 415,
+      "exact_ledger_rows": 998,
+      "facility_month_groups": 98
+    },
+    "202307-B": {
+      "release": "cf028f5d84a1",
+      "cases": 330,
+      "exact_ledger_rows": 821,
+      "facility_month_groups": 98
+    },
+    "202308-A": {
+      "release": "c5b99b1c9245",
+      "cases": 439,
+      "exact_ledger_rows": 972,
+      "facility_month_groups": 98
+    },
+    "202308-B": {
+      "release": "90f77e0af7b1",
+      "cases": 376,
+      "exact_ledger_rows": 922,
+      "facility_month_groups": 98
+    },
+    "202309-A": {
+      "release": "84eb72f07340",
+      "cases": 476,
+      "exact_ledger_rows": 1139,
+      "facility_month_groups": 98
+    },
+    "202309-B": {
+      "release": "ed8d65438f7d",
+      "cases": 404,
+      "exact_ledger_rows": 987,
+      "facility_month_groups": 98
+    },
+    "202310-A": {
+      "release": "834ccd467bbe",
+      "cases": 515,
+      "exact_ledger_rows": 1186,
+      "facility_month_groups": 98
+    },
+    "202310-B": {
+      "release": "0a45718808f1",
+      "cases": 433,
+      "exact_ledger_rows": 1121,
+      "facility_month_groups": 98
+    },
+    "202311-A": {
+      "release": "0b3c632c6b58",
+      "cases": 533,
+      "exact_ledger_rows": 1195,
+      "facility_month_groups": 98
+    },
+    "202311-B": {
+      "release": "1ad4ea10ac90",
+      "cases": 465,
+      "exact_ledger_rows": 1150,
+      "facility_month_groups": 98
+    },
+    "202312-A": {
+      "release": "f5b91304da3a",
+      "cases": 553,
+      "exact_ledger_rows": 1237,
+      "facility_month_groups": 98
+    },
+    "202312-B": {
+      "release": "1ebf91fa5d05",
+      "cases": 487,
+      "exact_ledger_rows": 1162,
+      "facility_month_groups": 98
+    },
+    "source_only": {
+      "release": "a3418b918db5",
+      "cases": 470,
+      "exact_ledger_rows": 0,
+      "facility_month_groups": 84
+    },
+    "clock_only": {
+      "release": "1aa14957bc30",
+      "cases": 470,
+      "exact_ledger_rows": 499,
+      "facility_month_groups": 84
+    },
+    "contract_only": {
+      "release": "10b37e09a77f",
+      "cases": 470,
+      "exact_ledger_rows": 430,
+      "facility_month_groups": 84
+    }
+  },
+  "unresolved_occurrences": 0,
+  "October_A_source_only_and_clock_only_membership_cases_checked": 515,
+  "configuration_only_equals_September_B": true
+}

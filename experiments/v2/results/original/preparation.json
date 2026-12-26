@@ -1,0 +1,200 @@
+{
+  "wall_s": 40.37788110016845,
+  "partitions": [
+    {
+      "file": "AMES2301.dbc",
+      "file_sha256": "98a81b8450ae8a2b13fab2a10a6e86f0b70c1fc6b32b6fb89b94b12901c25272",
+      "rows": 68248,
+      "token_status": {
+        "usable": 68248
+      },
+      "parquet_sha256": "d2092a7148fd8b39d5ad56f71448f9995411b6a93514b186e6fdf5d68c7817cf",
+      "dbf_crc32": "5cc946e7",
+      "decode_and_integrity_s": 0.040241500129923224,
+      "canonical_write_s": 3.1969294000882655,
+      "raw_reconciliation_s": 2.3965823999606073
+    },
+    {
+      "file": "AMES2302.dbc",
+      "file_sha256": "b777f817996e70cf515a5316da8bba9fb664c5ea773a91233b99346bdc44b2b3",
+      "rows": 66259,
+      "token_status": {
+        "usable": 66259
+      },
+      "parquet_sha256": "2836ec10babb62acd0a6824390cc036280be49f2500bdbb94272aca479fd77bd",
+      "dbf_crc32": "ebabc5d9",
+      "decode_and_integrity_s": 0.032659800024703145,
+      "canonical_write_s": 2.9757352999877185,
+      "raw_reconciliation_s": 2.479123700177297
+    },
+    {
+      "file": "AMES2303.dbc",
+      "file_sha256": "f080952d7b593d645f8273e2977dabc4a2da94b478683b8acba48f2d18e3e061",
+      "rows": 68935,
+      "token_status": {
+        "usable": 68935
+      },
+      "parquet_sha256": "5d9d17a4e13ce8f9237661babc8a68e628c30154d8ae50b308a22ca1f3e65601",
+      "dbf_crc32": "e462b2d3",
+      "decode_and_integrity_s": 0.046758499927818775,
+      "canonical_write_s": 3.011786000104621,
+      "raw_reconciliation_s": 2.309156100032851
+    },
+    {
+      "file": "AMES2304.dbc",
+      "file_sha256": "46b45cf3fcdff585d1e9a6c77cf6f266ee09921a2819aeaf12148cccb824092b",
+      "rows": 67172,
+      "token_status": {
+        "usable": 67172
+      },
+      "parquet_sha256": "3b224da08a26037b30983364e70e7faafffadac58166027f28e2d83837d1fc29",
+      "dbf_crc32": "55795e0a",
+      "decode_and_integrity_s": 0.04303600010462105,
+      "canonical_write_s": 2.879785600118339,
+      "raw_reconciliation_s": 2.5680008998606354
+    },
+    {
+      "file": "AMES2305.dbc",
+      "file_sha256": "ca81aad5e5e969244d64e817bf63e66152ae4ca7cf5381ce654a3a65b1a4a1b8",
+      "rows": 70727,
+      "token_status": {
+        "usable": 70727
+      },
+      "parquet_sha256": "0bba2822b2c6d08123a8025178dfbbc46e9ba31ebe0154fe0f3f0b7a3d1357cc",
+      "dbf_crc32": "c36173cd",
+      "decode_and_integrity_s": 0.032369500026106834,
+      "canonical_write_s": 2.9587894999422133,
+      "raw_reconciliation_s": 2.3609536001458764
+    },
+    {
+      "file": "AMES2306.dbc",
+      "file_sha256": "bdd78d7ed49df5d7173201a4d7aa7f10b8c06c3739bd48d0cb34ba5bd6cdab1a",
+      "rows": 68829,
+      "token_status": {
+        "usable": 68829
+      },
+      "parquet_sha256": "a5c8331cc75c418db6a5e5963eb7a98a6604b7cf87fcb3138edc3162a7ff1bb2",
+      "dbf_crc32": "beca7eaf",
+      "decode_and_integrity_s": 0.029535399982705712,
+      "canonical_write_s": 2.9074367999564856,
+      "raw_reconciliation_s": 2.4308788999915123
+    },
+    {
+      "file": "AMES2307.dbc",
+      "file_sha256": "c0f06ee40f82aa79f0ac980d631da235929297ab353b44de903fdc1b31b51045",
+      "rows": 68549,
+      "token_status": {
+        "usable": 68549
+      },
+      "parquet_sha256": "535aef2ae648df70a2271610789e51bccc0087908d9cced0248c3b48d85c9ab2",
+      "dbf_crc32": "505a98a3",
+      "decode_and_integrity_s": 0.026973000029101968,
+      "canonical_write_s": 2.895909800194204,
+      "raw_reconciliation_s": 2.222457399824634
+    },
+    {
+      "file": "AMES2308.dbc",
+      "file_sha256": "c4a6f2a194e715d6c75d01fbe0c9df75a4820ca0e2a7e6a635f50f9bb11f76dc",
+      "rows": 72618,
+      "token_status": {
+        "usable": 72618
+      },
+      "parquet_sha256": "632f97c1bb7772be19a0984ae60dd0dd462789e1da11205c0da6b5e851898a3c",
+      "dbf_crc32": "fedfefac",
+      "decode_and_integrity_s": 12.843117600074038,
+      "canonical_write_s": 2.7899934998713434,
+      "raw_reconciliation_s": 2.279870299855247
+    },
+    {
+      "file": "AMES2309.dbc",
+      "file_sha256": "2f3fafdd549a49dec1bbd6d067c4895c3d1379123939159cb451d92770cbb890",
+      "rows": 72954,
+      "token_status": {
+        "usable": 72954
+      },
+      "parquet_sha256": "19e1ab61ef56b505742add71118332797b370d679597374700466a32b50f81a0",
+      "dbf_crc32": "7bae3797",
+      "decode_and_integrity_s": 13.865474599879235,
+      "canonical_write_s": 2.926539900014177,
+      "raw_reconciliation_s": 2.4466868001036346
+    },
+    {
+      "file": "AMES2310.dbc",
+      "file_sha256": "11e7ab6a5c49361e041a7719a28c2032d24c2a95d7a0ebe20b05070ea143a2a2",
+      "rows": 74700,
+      "token_status": {
+        "usable": 74700
+      },
+      "parquet_sha256": "4c846d9afd852e913fb3dcf59230acc340d955914c7f7cfc1e38ff72f70c07e5",
+      "dbf_crc32": "2dfd2925",
+      "decode_and_integrity_s": 13.801468800054863,
+      "canonical_write_s": 3.10686570010148,
+      "raw_reconciliation_s": 2.9242639001458883
+    },
+    {
+      "file": "AMES2311.dbc",
+      "file_sha256": "2495c8fd5cd77f5f0d5e88487fc98f6fa0a7af69adfbf2b8e2906a8259f7568d",
+      "rows": 73494,
+      "token_status": {
+        "usable": 73494
+      },
+      "parquet_sha256": "2f99a373fdc2c08d6b73616fbd83cf9db025c75cc8f6bec24f86c4e3954262d5",
+      "dbf_crc32": "71c24abe",
+      "decode_and_integrity_s": 16.062276900047436,
+      "canonical_write_s": 3.384758200030774,
+      "raw_reconciliation_s": 2.522088000085205
+    },
+    {
+      "file": "AMES2312.dbc",
+      "file_sha256": "cb4e3a6a3fdcea5b1f4914473772c3fa74665c0409ffe0b90f5835c5c90b7261",
+      "rows": 73823,
+      "token_status": {
+        "usable": 73823
+      },
+      "parquet_sha256": "008c596a2ffd20f1ea7b893a8983f1bbc6e64f1f2c27acc6837295dfef58994a",
+      "dbf_crc32": "3e5af508",
+      "decode_and_integrity_s": 16.222395099932328,
+      "canonical_write_s": 3.143709799973294,
+      "raw_reconciliation_s": 2.1159113999456167
+    },
+    {
+      "file": "AMES2401.dbc",
+      "file_sha256": "a973d363e76352b618b23ad25220bea4df4651886309c7170f4a13505baa3d51",
+      "rows": 75131,
+      "token_status": {
+        "usable": 75131
+      },
+      "parquet_sha256": "a21dfe3f7decd3396edbb95927e6b3fcd32f226ed379ff2c9e481a6a8718b27e",
+      "dbf_crc32": "bb05b0a5",
+      "decode_and_integrity_s": 8.457417299970984,
+      "canonical_write_s": 2.362712600035593,
+      "raw_reconciliation_s": 1.8937395999673754
+    },
+    {
+      "file": "AMES2402.dbc",
+      "file_sha256": "b2a4b94acee2d61238c394ee7e975a74ce9057b7babe9dfb9d7906888c5ee4f1",
+      "rows": 73575,
+      "token_status": {
+        "usable": 73575
+      },
+      "parquet_sha256": "10ca98addb83b69e5fe70b3c058385478369f885141112b800279adf758f6d82",
+      "dbf_crc32": "586f3fc9",
+      "decode_and_integrity_s": 10.507192900171503,
+      "canonical_write_s": 2.2142324000597,
+      "raw_reconciliation_s": 1.7546758998651057
+    },
+    {
+      "file": "AMES2403.dbc",
+      "file_sha256": "6e2effea6f2329d779d1026e60083aca2e3d1e2261e67d3eb1f1eaa2751957b5",
+      "rows": 72959,
+      "token_status": {
+        "usable": 72959
+      },
+      "parquet_sha256": "297a1fa6d07ba9c94f569863ca3e2b4fe09832f07d9d0d2742736460a9084c83",
+      "dbf_crc32": "f3cb9847",
+      "decode_and_integrity_s": 9.304615000030026,
+      "canonical_write_s": 2.1471669001039118,
+      "raw_reconciliation_s": 1.5758209000341594
+    }
+  ]
+}

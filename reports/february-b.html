@@ -1,0 +1,47 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>February 2024 · Contract B release</title><style>
+*{box-sizing:border-box}html{background:#edf2ef;color:#162f2b;font:16px/1.52 "Segoe UI",Arial,sans-serif}
+body{margin:2rem auto;max-width:57rem;padding:2.5rem 3rem;background:white;border-top:7px solid #216856}
+h1,h2,p,figure{margin:0} h1{font:600 clamp(2rem,5vw,3.1rem)/1.16 Georgia,serif;margin:.4rem 0 .65rem}
+h2{font:600 1.44rem/1.3 Georgia,serif;margin-bottom:.6rem}p+p{margin-top:.6rem}
+header p:first-child{color:#246b57;font-weight:700}section,details{margin-top:1.65rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-top:1.25rem}
+.grid div{padding:.8rem 1rem;background:#e9f2ed;border-left:3px solid #367b64}strong.num{display:block;font-size:1.8rem}
+table{width:100%;border-collapse:collapse;margin:.7rem 0}td,th{padding:.48rem .4rem;text-align:left;border-bottom:1px solid #d0dbd5}th{font-size:.9rem}
+.bridge th,.bridge td{font-size:1rem}.bridge td{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bridge th{font-weight:400}.bridge .balance>*{background:#e9f2ed;font-weight:700}
+.note{border-left:3px solid #367b64;padding:.35rem 1rem;margin-top:1rem}.grid div{font-size:.93rem}
+code{overflow-wrap:anywhere;font-size:.85em}summary{cursor:pointer;font-weight:650}
+footer{margin-top:1.4rem;padding-top:1rem;border-top:1px solid #bacbc2;color:#3d5750}
+@media(max-width:650px){body{margin:0;padding:1.3rem}.grid{gap:.25rem}.grid div{padding:.55rem .35rem;font-size:.78rem;border:0}strong.num{font-size:1.28rem}td,th{padding:.35rem}}
+@media print{html{background:white}body{margin:0;padding:1rem;border:none}section,tr{break-inside:avoid}}
+</style><body><header><p>Espírito Santo · Medication authorizations · Contract B</p>
+<h1>February 2024 delivery</h1>
+<p>This monthly extract grew from <strong>3,196 to 3,297 rows</strong>. Changes in eligibility affected earlier records as well as newly reported activity.</p></header>
+<div class="grid"><div><strong class="num">719</strong>rows added</div>
+<div><strong class="num">618</strong>rows removed</div>
+<div><strong class="num">+101</strong>net change</div></div>
+<section><h2>Reconciling January to February</h2>
+<p>Contract B requires a selected procedure in three distinct production months out of six. When a source token qualifies, every active row for it within the window enters the delivery, including other procedures.</p>
+<table class="bridge" aria-label="Changes in delivered rows"><thead><tr><th scope="col">What happened</th><td><strong>Rows</strong></td></tr></thead><tbody>
+<tr class="balance"><th scope="row">January delivery · August–January</th><td>3,196</td></tr>
+<tr><th scope="row">Newly reported rows delivered</th><td>+549</td></tr>
+<tr><th scope="row">Earlier rows that became eligible</th><td>+170</td></tr>
+<tr><th scope="row">August rows that aged out</th><td>−506</td></tr>
+<tr><th scope="row">Still-in-window rows that lost eligibility</th><td>−112</td></tr>
+<tr class="balance"><th scope="row">February delivery · September–February</th><td>3,297</td></tr>
+</tbody></table>
+<p>These four categories count each change once for this transition. The other 2,578 rows carried over. Distinct tokens rose from 481 to 504 as 48 entered and 25 left.</p>
+<div class="note"><p><strong>282 of 1,337 changes involved earlier rows still inside the window.</strong>
+Updating only newly reported and expired rows would give 3,196 + 549 − 506 = 3,239. That file would omit 170 eligible rows and retain 112 ineligible ones.</p></div></section>
+<section><h2>How a third month brought in earlier rows</h2>
+<p>For 7 newly qualifying tokens, the January delivery rule found two matching months. The February file and the new window together brought each to three. Neither change alone would have qualified them.</p>
+<p>Each contributed one new match and five earlier rows. That accounts for 42 of the 719 additions, including 35 earlier rows already on file. Each token counted once in each of six facility and month groups and once across the entire delivery.</p></section>
+<section><h2>Checks and limits</h2><p>The delivered records and distinct tokens matched independent SQL. Facility counts and the record of additions and removals reconciled. The ledger left 0 of 1,337 changes unexplained. Other evidence labels can overlap.</p>
+<p>This portfolio report illustrates a monthly review using real Brazilian SIA-AM files. The incremental experiment produced this delivery. Full rebuild remains the default. The data cannot establish individual identity, dispensing or why an administrator reported an observation.</p></section>
+<details><summary>Input versions and contract identity (14 processing files)</summary>
+<p>Release <code>0144cae1f6a1</code>, predecessor <code>b6d850237048</code>. Run <code>original</code>.
+Contract B SHA-256 <code>9b1ffbd99363c9a9dbfcca3c424746cf1abc70ab6536223400830c5fd2a8c880</code>. Missing expected files total 0.</p>
+<p>The selected principal procedure codes are 0604500092, 0604500106. Multiple matches in one production month count once.</p>
+<table><thead><tr><th>File</th><th>DBC SHA-256</th></tr></thead><tbody><tr><td>AMES2301.dbc</td><td><code>98a81b8450ae8a2b13fab2a10a6e86f0b70c1fc6b32b6fb89b94b12901c25272</code></td></tr><tr><td>AMES2302.dbc</td><td><code>b777f817996e70cf515a5316da8bba9fb664c5ea773a91233b99346bdc44b2b3</code></td></tr><tr><td>AMES2303.dbc</td><td><code>f080952d7b593d645f8273e2977dabc4a2da94b478683b8acba48f2d18e3e061</code></td></tr><tr><td>AMES2304.dbc</td><td><code>46b45cf3fcdff585d1e9a6c77cf6f266ee09921a2819aeaf12148cccb824092b</code></td></tr><tr><td>AMES2305.dbc</td><td><code>ca81aad5e5e969244d64e817bf63e66152ae4ca7cf5381ce654a3a65b1a4a1b8</code></td></tr><tr><td>AMES2306.dbc</td><td><code>bdd78d7ed49df5d7173201a4d7aa7f10b8c06c3739bd48d0cb34ba5bd6cdab1a</code></td></tr><tr><td>AMES2307.dbc</td><td><code>c0f06ee40f82aa79f0ac980d631da235929297ab353b44de903fdc1b31b51045</code></td></tr><tr><td>AMES2308.dbc</td><td><code>c4a6f2a194e715d6c75d01fbe0c9df75a4820ca0e2a7e6a635f50f9bb11f76dc</code></td></tr><tr><td>AMES2309.dbc</td><td><code>2f3fafdd549a49dec1bbd6d067c4895c3d1379123939159cb451d92770cbb890</code></td></tr><tr><td>AMES2310.dbc</td><td><code>11e7ab6a5c49361e041a7719a28c2032d24c2a95d7a0ebe20b05070ea143a2a2</code></td></tr><tr><td>AMES2311.dbc</td><td><code>2495c8fd5cd77f5f0d5e88487fc98f6fa0a7af69adfbf2b8e2906a8259f7568d</code></td></tr><tr><td>AMES2312.dbc</td><td><code>cb4e3a6a3fdcea5b1f4914473772c3fa74665c0409ffe0b90f5835c5c90b7261</code></td></tr><tr><td>AMES2401.dbc</td><td><code>a973d363e76352b618b23ad25220bea4df4651886309c7170f4a13505baa3d51</code></td></tr><tr><td>AMES2402.dbc</td><td><code>b2a4b94acee2d61238c394ee7e975a74ce9057b7babe9dfb9d7906888c5ee4f1</code></td></tr></tbody></table></details>
+<footer>Counts cover authorization records and source tokens in the loaded files.</footer></body></html>

@@ -1,0 +1,21 @@
+{
+  "sealed_utc": "2026-12-25T19:33:05.665999+00:00",
+  "freeze_commit": "3aaa90334c5200ca632374a52c6b29da32aca270",
+  "index": "private/v2test/original-archive.csv",
+  "index_sha256": "a3e460fc486f4c11f5cb03f541882c0b43aba7ee12a87520d3e2bfd264397f8b",
+  "files": 996,
+  "bytes": 181168366,
+  "post_score_audit_sha256": "65c4e58d29d5847fd949f082deded303e6ae61b0f6a905ecc8b22c1048b82d60",
+  "original_public_artifacts": {
+    "experiments/v2/results/original/checks.json": "cbb4b3fe78cbec6497fc6a7a61a5dcbe125830bf2a6ed4a8e6b68a962fa7d61a",
+    "experiments/v2/results/original/preparation.json": "71e87bf20ec959b85c057fc4e1e786a3a849a63b8204dc2edfd8c8a66e7571ed",
+    "experiments/v2/results/original/process_memory.json": "078c9de7fbf33b107ed0594cd9951c08db589288e21a2c98b6519acdce9e8696",
+    "experiments/v2/results/original/releases.csv": "74222074da56ba738809cdec54159d10ebfa1e0263fd28d12ba8d1d8bb281d96",
+    "experiments/v2/results/original/score.json": "1604f122ea68ff0841d5d510156eeb62f7986adb0b0aeb5d2fe91d3a37105be7",
+    "experiments/v2/results/original/start.json": "fc9bcddb7ec50d576202e723ea8a961f48f5eed0f4b1d33f75ef443cd4291942",
+    "experiments/v2/results/original/summary.csv": "22f25374b1c10760d62ca30c4fde51000700b277c72903e00616906f41bc1200",
+    "experiments/v2/results/original/trials.csv": "f167ff1edf8fef6d80675be3966c0ca33ecec30f5c6a870893850bed87abaa2a"
+  },
+  "checked_pairs": 30,
+  "checked_trial_receipts": 72
+}

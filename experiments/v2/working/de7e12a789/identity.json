@@ -1,0 +1,23 @@
+{
+  "started_utc": "2026-12-25T19:03:09.880148+00:00",
+  "run_id": "de7e12a789",
+  "manifest_sha256": "c3332f8ff0ee1ae98084446d8df8b97372da9c9c14f542707865cb5cea8d25d4",
+  "python": "3.13.17",
+  "duckdb": "2.0.1",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "logical_cpus": 8,
+  "threads": 2,
+  "sha256": {
+    "tools\\v2_pilot.py": "d4afc92e94905eb96f8c427f8701ba654f19ae3fee10c0b261c0caa621e70bc1",
+    "tools\\v2_release.py": "40e44d6c0d209cf4a8776cc62e740aa46a6ad4edce720b221f546a51c0732832",
+    "tools\\v2_explain.py": "95cbba97a863c49a7cb7e8b890138f67c5bc2a35f2f156d6c279a3e6428b5a89",
+    "tools\\v1_release.py": "46264decee65fbbc8283db9677eec2885fa482b1a5b4b9b146025c581a393e5d",
+    "tools\\v1_prepare.py": "2f4c169da81c1f6fa58a3bf9729c96731b1d9b76f53cf2fb92289602857759b8",
+    "tools\\v1_verify.py": "80e5efea1fd3e5b5162a603205f8ad8b52939c874382613e1f236483fe9f2dd7",
+    "sql\\v1_reference.sql": "d70af737611919ec6a053f877b366d848a3b95100f47dbedef1d49c72dc6b11e",
+    "configs\\A.json": "8507ab1a0290b70f0a7bb4177f7188bcaf77baf2bb1392fdab14d182a782550b",
+    "configs\\B.json": "9b1ffbd99363c9a9dbfcca3c424746cf1abc70ab6536223400830c5fd2a8c880",
+    "experiments\\v2\\working\\protocol.md": "f9de2026785c585806d49c59ad7f5034f82901dd63462c303736822544d8112c"
+  }
+}

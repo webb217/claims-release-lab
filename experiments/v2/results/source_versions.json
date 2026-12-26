@@ -1,0 +1,41 @@
+[
+  {
+    "period": "2024-01",
+    "proposed_role": "V2 reserved",
+    "file": "AMES2401.dbc",
+    "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIASUS/200801_/Dados/AMES2401.dbc",
+    "listed_bytes": 4224757,
+    "listing_timestamp_verbatim": "02-05-25  09:01PM",
+    "status": "listed_unacquired",
+    "local_path": "private/v2test/raw/AMES2401.dbc",
+    "bytes": 4224757,
+    "acquired_utc": "2026-12-25T19:28:13.397694+00:00",
+    "sha256": "a973d363e76352b618b23ad25220bea4df4651886309c7170f4a13505baa3d51"
+  },
+  {
+    "period": "2024-02",
+    "proposed_role": "V2 reserved",
+    "file": "AMES2402.dbc",
+    "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIASUS/200801_/Dados/AMES2402.dbc",
+    "listed_bytes": 4126929,
+    "listing_timestamp_verbatim": "03-07-25  06:56PM",
+    "status": "listed_unacquired",
+    "local_path": "private/v2test/raw/AMES2402.dbc",
+    "bytes": 4126929,
+    "acquired_utc": "2026-12-25T19:28:21.512041+00:00",
+    "sha256": "b2a4b94acee2d61238c394ee7e975a74ce9057b7babe9dfb9d7906888c5ee4f1"
+  },
+  {
+    "period": "2024-03",
+    "proposed_role": "V2 reserved",
+    "file": "AMES2403.dbc",
+    "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIASUS/200801_/Dados/AMES2403.dbc",
+    "listed_bytes": 3729453,
+    "listing_timestamp_verbatim": "04-08-25  06:54AM",
+    "status": "listed_unacquired",
+    "local_path": "private/v2test/raw/AMES2403.dbc",
+    "bytes": 3729453,
+    "acquired_utc": "2026-12-25T19:28:28.907192+00:00",
+    "sha256": "6e2effea6f2329d779d1026e60083aca2e3d1e2261e67d3eb1f1eaa2751957b5"
+  }
+]

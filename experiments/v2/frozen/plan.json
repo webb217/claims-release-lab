@@ -1,0 +1,106 @@
+{
+  "created_utc": "2026-12-25T19:27:29.598041+00:00",
+  "frozen_implementation_parent": "de6ef7d5f324182c313079bc44eaf682b437c2d1",
+  "pilot_run": "de7e12a789",
+  "working_history": "2023-01 through 2023-12",
+  "test_months": [
+    "2024-01",
+    "2024-02",
+    "2024-03"
+  ],
+  "contracts": [
+    "A",
+    "B"
+  ],
+  "test_inventory": [
+    {
+      "period": "2024-01",
+      "proposed_role": "V2 reserved",
+      "file": "AMES2401.dbc",
+      "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIASUS/200801_/Dados/AMES2401.dbc",
+      "listed_bytes": 4224757,
+      "listing_timestamp_verbatim": "02-05-25  09:01PM",
+      "status": "listed_unacquired"
+    },
+    {
+      "period": "2024-02",
+      "proposed_role": "V2 reserved",
+      "file": "AMES2402.dbc",
+      "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIASUS/200801_/Dados/AMES2402.dbc",
+      "listed_bytes": 4126929,
+      "listing_timestamp_verbatim": "03-07-25  06:56PM",
+      "status": "listed_unacquired"
+    },
+    {
+      "period": "2024-03",
+      "proposed_role": "V2 reserved",
+      "file": "AMES2403.dbc",
+      "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIASUS/200801_/Dados/AMES2403.dbc",
+      "listed_bytes": 3729453,
+      "listing_timestamp_verbatim": "04-08-25  06:54AM",
+      "status": "listed_unacquired"
+    }
+  ],
+  "still_reserved": [
+    "2024-04",
+    "2024-05",
+    "2024-06"
+  ],
+  "criteria": {
+    "forecast": [
+      1.3,
+      1.65
+    ],
+    "max_R": 0.8,
+    "max_total": 0.9,
+    "max_missing_or_extra_record_occurrences": 0,
+    "max_missing_or_extra_tokens": 0,
+    "max_manual_state_repairs": 0,
+    "requirements_verbatim": "J4.txt"
+  },
+  "seeds": {
+    "A": {
+      "release_id": "f5b91304da3a",
+      "receipt_sha256": "2dbdfa9db9d71ed5204aad9098cdfd36612256c9835f3a417ed8a9226519ceaf",
+      "logical_sha256": {
+        "records": "7936b5cf92dea2bf556750d9c11d14874c0b7d6b58f003b646f74f55f05eb437",
+        "tokens": "f3e69ed160df62b6dd16f2d268aab83aacd4265265023dc58ffad49bb468e81f",
+        "matching_months": "12df174a8fbd68d46845dea45d863999d7e98433d13202aaba67f9665fe1454d"
+      }
+    },
+    "B": {
+      "release_id": "1ebf91fa5d05",
+      "receipt_sha256": "3f840a020d55807773a374718574833a90f6ca62210291d02014a73536d30155",
+      "logical_sha256": {
+        "records": "8807f56b1f243e78310bcb62b9d19956c61f3d1c960df8eb7608ab8c09679897",
+        "tokens": "aad0a1722b1e62011636ed5dcfbbf0375f895ee385bfd866f208645eb8c326cf",
+        "matching_months": "12df174a8fbd68d46845dea45d863999d7e98433d13202aaba67f9665fe1454d"
+      }
+    }
+  },
+  "sha256": {
+    "requirements.txt": "163b5a1ee924e6af3157b723d77af741e766899a309ff996073eb26d66f3374a",
+    "data/manifest.json": "8345edcbfb1a1c325cf819cd636effda1eadd0ab479ead64ccaf1ae868bb9ba1",
+    "data/v1_manifest.json": "c3332f8ff0ee1ae98084446d8df8b97372da9c9c14f542707865cb5cea8d25d4",
+    "configs/A.json": "8507ab1a0290b70f0a7bb4177f7188bcaf77baf2bb1392fdab14d182a782550b",
+    "configs/B.json": "9b1ffbd99363c9a9dbfcca3c424746cf1abc70ab6536223400830c5fd2a8c880",
+    "sql/v1_reference.sql": "d70af737611919ec6a053f877b366d848a3b95100f47dbedef1d49c72dc6b11e",
+    "tools/j1_acquire.py": "6dd7b916cc2dc67e18192a49a050394d878c9a538e3b635dfd056ed3adc99e0c",
+    "tools/j1_qualify.py": "8b8b9d69d1a1c85a4701b3329d76d8d9823727a5d9e48f87b8d326f5bf628b8c",
+    "tools/v1_acquire.py": "f7f52bfb0ec64024e5a0a7bb88da9f910b1ee8e3dffd83b85306889926db0508",
+    "tools/v1_prepare.py": "2f4c169da81c1f6fa58a3bf9729c96731b1d9b76f53cf2fb92289602857759b8",
+    "tools/v1_release.py": "46264decee65fbbc8283db9677eec2885fa482b1a5b4b9b146025c581a393e5d",
+    "tools/v1_verify.py": "80e5efea1fd3e5b5162a603205f8ad8b52939c874382613e1f236483fe9f2dd7",
+    "tools/v2_release.py": "40e44d6c0d209cf4a8776cc62e740aa46a6ad4edce720b221f546a51c0732832",
+    "tools/v2_explain.py": "95cbba97a863c49a7cb7e8b890138f67c5bc2a35f2f156d6c279a3e6428b5a89",
+    "tools/v2_inspect.py": "a629c9b24e8ca0214cc103b5bba49e4c9e3f208baae6d9aa38a0002affe34098",
+    "tools/v2_pilot.py": "d4afc92e94905eb96f8c427f8701ba654f19ae3fee10c0b261c0caa621e70bc1",
+    "tools/v2_test.py": "99340f3ddf2b055a8d44132ad495f3ce06097f90cc2c3124a3c5cf6703a819ba",
+    "tools/v2_test_source.py": "964d1d3031d3087589951580cc73a09db54ad5679683c14e2e323eb91989772c",
+    "tests/test_v2.py": "30c6e9539385956251493361aaabddf44b02ffe9f958075e56f374e308fcbb33",
+    "experiments/v2/working/protocol.md": "f9de2026785c585806d49c59ad7f5034f82901dd63462c303736822544d8112c",
+    "experiments/v2/working/de7e12a789/working_releases.csv": "bba1e76966a1f02f8bc7bf0b6af27af4d190e7ad9d9e6240db45764a65688003",
+    "experiments/v2/frozen/protocol.md": "a1acb93e15d1340dbefa93637e31a87824cc71fc29195f259a2da1066031c958",
+    "experiments/v2/frozen/J4.txt": "36201aacf881576787f53c66f85b4619132feac0e4df31e67fb0f87096922866"
+  }
+}

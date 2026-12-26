@@ -1,0 +1,7 @@
+workload,cases,changed_cases,ledger_occurrences,source_and_clock_joint,clock_alone_sufficient,source_alone_sufficient
+202401-A,593,572,1339,48,32,0
+202401-B,497,476,1128,34,16,0
+202402-A,588,570,1326,27,20,0
+202402-B,529,511,1337,48,25,0
+202403-A,612,595,1425,44,21,0
+202403-B,532,516,1299,28,26,0

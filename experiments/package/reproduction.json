@@ -1,0 +1,56 @@
+{
+  "designation": "J8 cached reproduction after original scoring",
+  "fresh_python": "3.13.17",
+  "install": "New Windows venv; nine requirements installed from cached wheels; pip check passed",
+  "raw_files": 15,
+  "raw_rows_reconciled": 1067973,
+  "pytest_passed": 19,
+  "full_rebuild_run": "611dbbaec51c",
+  "full_rebuild_deliveries": 14,
+  "full_rebuild_compared_to": "70537cbf3bfb",
+  "reserved_replay": "replay-3bca0c87",
+  "reserved_releases": [
+    {
+      "workload": "202401-A",
+      "original": "0e46aac7ad2a",
+      "reproduction": "1b98faa942ba"
+    },
+    {
+      "workload": "202401-B",
+      "original": "b6d850237048",
+      "reproduction": "855c4954918f"
+    },
+    {
+      "workload": "202402-A",
+      "original": "2dc676fad64c",
+      "reproduction": "1f3ebc9e82e5"
+    },
+    {
+      "workload": "202402-B",
+      "original": "0144cae1f6a1",
+      "reproduction": "e26e6c26a9ed"
+    },
+    {
+      "workload": "202403-A",
+      "original": "985ed8f297d6",
+      "reproduction": "d78a98d790ec"
+    },
+    {
+      "workload": "202403-B",
+      "original": "2c49cbed2a46",
+      "reproduction": "4682a8d24eff"
+    }
+  ],
+  "products_compared_in_both_directions": [
+    "records.parquet",
+    "tokens.parquet",
+    "changes.parquet"
+  ],
+  "differences_per_product_per_direction_per_delivery": 0,
+  "exact_facility_summaries": true,
+  "exact_reserved_ledger_bytes": true,
+  "replay_R": 1.519632134079577,
+  "replay_total_ratio": 1.0861169414010647,
+  "original_decision_score_unchanged": true,
+  "network_refetch_tested_at_J8": false
+}

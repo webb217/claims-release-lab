@@ -1,0 +1,46 @@
+{
+  "runs": {
+    "70537cbf3bfb": {
+      "completed_utc": "2026-12-25T17:41:21.922095+00:00",
+      "duckdb": "2.0.1",
+      "python": "3.13.17",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+      "logical_cpus": 8,
+      "duckdb_threads": 2,
+      "manifest_sha256": "c3332f8ff0ee1ae98084446d8df8b97372da9c9c14f542707865cb5cea8d25d4",
+      "code_sha256": {
+        "tools\\v1_release.py": "46264decee65fbbc8283db9677eec2885fa482b1a5b4b9b146025c581a393e5d",
+        "tools\\v1_verify.py": "80e5efea1fd3e5b5162a603205f8ad8b52939c874382613e1f236483fe9f2dd7",
+        "tools\\v1_prepare.py": "2f4c169da81c1f6fa58a3bf9729c96731b1d9b76f53cf2fb92289602857759b8",
+        "tools\\j1_qualify.py": "8b8b9d69d1a1c85a4701b3329d76d8d9823727a5d9e48f87b8d326f5bf628b8c",
+        "sql\\v1_reference.sql": "d70af737611919ec6a053f877b366d848a3b95100f47dbedef1d49c72dc6b11e"
+      }
+    },
+    "6475147b6caf": {
+      "completed_utc": "2026-12-25T17:41:47.344892+00:00",
+      "duckdb": "2.0.1",
+      "python": "3.13.17",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+      "logical_cpus": 8,
+      "duckdb_threads": 2,
+      "manifest_sha256": "c3332f8ff0ee1ae98084446d8df8b97372da9c9c14f542707865cb5cea8d25d4",
+      "code_sha256": {
+        "tools\\v1_release.py": "46264decee65fbbc8283db9677eec2885fa482b1a5b4b9b146025c581a393e5d",
+        "tools\\v1_verify.py": "80e5efea1fd3e5b5162a603205f8ad8b52939c874382613e1f236483fe9f2dd7",
+        "tools\\v1_prepare.py": "2f4c169da81c1f6fa58a3bf9729c96731b1d9b76f53cf2fb92289602857759b8",
+        "tools\\j1_qualify.py": "8b8b9d69d1a1c85a4701b3329d76d8d9823727a5d9e48f87b8d326f5bf628b8c",
+        "sql\\v1_reference.sql": "d70af737611919ec6a053f877b366d848a3b95100f47dbedef1d49c72dc6b11e"
+      }
+    }
+  },
+  "releases_per_run": 14,
+  "repeated_full_record_token_and_delta_multisets_equal": true,
+  "repeated_facility_csv_and_report_equal": true,
+  "B_token_and_record_multisets_contained_in_A": true,
+  "prior_release_counts_and_delta_balance_verified": true,
+  "source_rows": 846308,
+  "usable_tokens_in_12_files": 86557,
+  "excess_byte_identical_native_rows_across_all_files": 0
+}

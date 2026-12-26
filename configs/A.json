@@ -1,0 +1,9 @@
+{
+  "source": "SIA-AM",
+  "state": "ES",
+  "procedure_codes": ["0604500092", "0604500106"],
+  "qualification_window_months": 6,
+  "minimum_distinct_production_months": 2,
+  "history_window_months": 6,
+  "history_scope": "all_observed_procedures"
+}

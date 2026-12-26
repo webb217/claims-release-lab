@@ -1,0 +1,12 @@
+{
+  "designation": "original",
+  "freeze_commit": "3aaa90334c5200ca632374a52c6b29da32aca270",
+  "started_utc": "2026-12-25T19:28:52.127563+00:00",
+  "source_pins_sha256": "57c6d33f5da8aced60fddfb5bb7a68414fd415f118cad68d68bef5808a05b83e",
+  "python": "3.13.17",
+  "duckdb": "2.0.1",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "logical_cpus": 8,
+  "threads": 2
+}

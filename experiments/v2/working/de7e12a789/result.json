@@ -1,0 +1,10 @@
+{
+  "run_id": "de7e12a789",
+  "working_releases": 14,
+  "controlled_transitions": 3,
+  "timed_pairs": 30,
+  "warmup_pairs": 6,
+  "R": 1.5074802581372593,
+  "total_ratio": 1.1198263406838995,
+  "completed_utc": "2026-12-25T19:06:06.923810+00:00"
+}
