@@ -26,14 +26,16 @@ For each token, a month counts once if an active record lists either of two leve
 
 Once a token qualifies, the engine returns **all its active records in the window**, including other procedures and activity before the first match. Active records have no deletion flag in the source file.
 
-The [configuration test](experiments/v2/working/de7e12a789/controls.csv) used September 2023, the starting snapshot for the October update. With the month and source files held fixed, switching from A to B had to return exactly the same records as a separate September run under B.
+To test [configuration test](experiments/v2/working/de7e12a789/controls.csv) whether an existing customer’s configuration could be changed without introducing discrepancies, the September 2023 delivery originally generated under Contract A was reconfigured to use Contract B’s eligibility criteria. The reporting period and underlying source files remained unchanged.
+
+A September delivery had already been generated under Contract B as part of the regular monthly processing cycle. This provided a benchmark against which to verify the reconfigured delivery. Both extracts should contain identical records, regardless of their previous configurations.
 
 | [September 2023](experiments/v2/working/de7e12a789/working_releases.csv) | Minimum matching months | Qualifying tokens | Records delivered |
 | --- | ---: | ---: | ---: |
 | Contract A | 2 | 470 | 3,045 |
 | Contract B | 3 | 390 | 2,615 |
 
-The rule change triggered a full rebuild. It removed **430 records for 80 tokens**, added none and [matched the separate B delivery exactly](experiments/v2/working/de7e12a789/audit.json).
+The configuration change triggered a full rebuild, removing 430 records associated with 80 tokens that no longer qualified. The resulting 2,615 records [matched the separate B delivery exactly](experiments/v2/working/de7e12a789/audit.json).
 
 ## 2. Reconciling successive monthly deliveries
 
@@ -68,7 +70,7 @@ The original engine rebuilt each monthly snapshot from source. In the developmen
 
 The incremental method updates the matching months saved for each token. It reuses records that remain eligible and retrieves all available records in the window for newly qualifying tokens. Both methods produce a complete snapshot. Each had to match an [independent SQL calculation](sql/v1_reference.sql) on every record and distinct token.
 
-I expected reuse to speed up retrieval. In a [pilot comparing both methods on the October–December 2023 updates](experiments/v2/working/de7e12a789/result.json), incremental retrieval took 50.7% longer. Based on that result, I expected the slowdown to persist.
+I initially expected reuse to speed up retrieval. In a [pilot comparing both methods on the October–December 2023 updates](experiments/v2/working/de7e12a789/result.json), incremental retrieval took 50.7% longer. Based on that result, I expected the slowdown to persist.
 
 Before opening the 2024 files, I [recorded my forecast and the minimum time savings required to switch](experiments/v2/frozen/J4.txt). I set separate thresholds for retrieval and the complete release, which also includes explaining changes, verifying outputs and publishing locally.
 
